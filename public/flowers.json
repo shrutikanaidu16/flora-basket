@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Yellow Bouquet",
+    "price": 550,
+    "image": "/images/flower2.webp"
+  },
+  {
+    "id": 2,
+    "name": "Lily Bouquet",
+    "price": 999,
+    "image": "/images/lily.webp"
+  },
+  {
+    "id": 3,
+    "name": "Rose Bouquet",
+    "price": 800,
+    "image": "/images/rose.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Purple Flower Bouquet",
+    "price": 800,
+    "image": "/images/purpleflower.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Red Flower Bouquet",
+    "price": 600,
+    "image": "/images/redflower.jfif"
+  },
+  {
+    "id": 6,
+    "name": "Magical Color Bouquet",
+    "price": 700,
+    "image": "/images/magicalcolor.webp"
+  },
+  {
+    "id": 7,
+    "name": "Mixed Flower Bouquet",
+    "price": 1500,
+    "image": "/images/mixedflower.jfif"
+  },
+  {
+    "id": 8,
+    "name": "Mix Rose Bouquet",
+    "price": 1200,
+    "image": "/images/mixrose.jpg"
+  }
+]
